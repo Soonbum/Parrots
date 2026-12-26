@@ -45,7 +45,7 @@ export function describe(sp, variantSpec = '') {
   if (isGreen && c.u === COL.g) c.u = '#5cb043';
   c.h = s.h ?? s.b;
   c.c = s.c ?? c.h; c.f = s.f ?? c.c; c.n = s.n ?? (s.h ? c.h : s.b);
-  c.k = s.k ?? c.h; c.l = s.l ?? s.f ?? s.k ?? c.h; c.t = s.t ?? s.h ?? c.u;
+  c.k = s.k ?? c.h; c.l = s.l ?? s.f ?? (s.k && s.k === s.t ? s.k : c.h); c.t = s.t ?? s.h ?? c.u;
   c.r = s.r ?? c.u; c.e = s.e ?? c.u; c.v = s.v ?? c.e;
   c.w = s.w ?? s.b; c.s = s.s ?? c.w; c.p = s.p ?? mix(c.w, '#20242c', 0.35);
   c.m = s.m ?? s.b; c.d = s.d ?? s.b; c.x = s.x ?? mix(c.d, '#ffffff', 0.12);
