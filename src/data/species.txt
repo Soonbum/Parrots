@@ -1,0 +1,482 @@
+@Strigops|nz|kakapo|bO uO kO cO dO qa ia lt
+habroptilus|카카포|Kakapo|62|#bar
+@Nestor|nz|kea|bO uO qS dO
+meridionalis|카카|New Zealand Kaka|45|bC cA kH oM eR mR uC #scal
+notabilis|케아|Kea|48|bO uO mR eO pB #scal
+@Nymphicus|cockatoo|cockatiel|bA hY kH sW wA dA qA yY uA
+hollandicus|왕관앵무|Cockatiel|32|
+@Probosciger|cockatoo|palm|bS uS aR yS qK dS hS
+aterrimus|야자잎검은유황앵무|Palm Cockatoo|58|
+@Callocephalon|cockatoo|gang|bS uS hR yR qa #scal
+fimbriatum|갱갱유황앵무|Gang-gang Cockatoo|35|
+@Calyptorhynchus|cockatoo|blackcockatoo|bK uK qS xR yK
+banksii|붉은꼬리검은유황앵무|Red-tailed Black-Cockatoo|60|
+lathami|글로시검은유황앵무|Glossy Black-Cockatoo|48|bC uC hC bK qa
+@Zanda|cockatoo|blackcockatoo|bK uK qS yK
+baudinii|긴부리검은유황앵무|Baudin's Black-Cockatoo|56|kW xW #scal
+funerea|노란꼬리검은유황앵무|Yellow-tailed Black-Cockatoo|63|kY xY qa #scal
+latirostris|짧은부리검은유황앵무|Carnaby's Black-Cockatoo|55|kW xW #scal
+@Eolophus|cockatoo|galah|bA uP hP cP yP kP wA mA eP qa
+roseicapilla|갈라유황앵무|Galah|35|cp yp
+@Cacatua|cockatoo|cockatoo|bW uW yY qK zW vW
+alba|흰유황앵무|White Cockatoo|46|yW
+citrinocristata|주황볏유황앵무|Citron-crested Cockatoo|33|yH kH
+ducorpsii|솔로몬유황앵무|Solomons Corella|31|yW zb qa #lowcrest
+galerita|큰유황앵무|Sulphur-crested Cockatoo|49|yY
+goffiniana|고핀유황앵무|Tanimbar Corella|31|yW lh qa zW #lowcrest
+haematuropygia|필리핀유황앵무|Philippine Cockatoo|31|yW vR qa #lowcrest
+leadbeateri|분홍유황앵무|Pink Cockatoo|37|up kp np yR qa eW
+moluccensis|몰루카유황앵무|Salmon-crested Cockatoo|50|bf uf yo hf wf #salmon
+ophthalmica|푸른눈유황앵무|Blue-eyed Cockatoo|48|yY zb
+pastinator|서부코렐라|Western Corella|44|yW lH zb qa #lowcrest
+sanguinea|작은코렐라|Little Corella|38|yW lh zb qa #lowcrest
+sulphurea|노랑볏유황앵무|Yellow-crested Cockatoo|33|yY ky
+tenuirostris|긴부리코렐라|Long-billed Corella|38|yW lH tH zb qa #lowcrest #longbill
+@Psittacus|africa|grey|bA uA he dR aW qK iy
+erithacus|회색앵무|Gray Parrot|33|#scal
+timneh|팀네회색앵무|Timneh Parrot|28|bS uA dM qh #scal
+@Poicephalus|africa|stocky|bG ug qS
+crassus|니암니암앵무|Niam-Niam Parrot|25|hC rO bG
+cryptoxanthus|갈색머리앵무|Brown-headed Parrot|22|hC tO iY
+flavifrons|노란이마앵무|Yellow-fronted Parrot|28|fY cY kY
+fuscicollis|갈색목앵무|Brown-necked Parrot|33|hT fR sR pS #scal
+gulielmi|붉은이마앵무|Red-fronted Parrot|28|fH cH sH pK
+meyeri|마이어앵무|Meyer's Parrot|22|bC hC rC eq fY sY uq
+robustus|케이프앵무|Cape Parrot|33|hO sH pS bG #scal
+rueppellii|뤼펠앵무|Rüppell's Parrot|22|bC uC hS sY eB mB
+rufiventris|붉은배앵무|Red-bellied Parrot|22|bC hC rC eH uH vg
+senegalus|세네갈앵무|Senegal Parrot|23|hS rG eH uY iY
+@Coracopsis|africa|vasa|bC uC qh
+barklyi|세이셸검은앵무|Seychelles Parrot|35|bS uC
+nigra|작은바사앵무|Lesser Vasa Parrot|35|bK uC
+sibilans|코모로검은앵무|Comoro Black Parrot|31|
+vasa|큰바사앵무|Greater Vasa Parrot|50|bS uS
+@Agapornis|africa|lovebird|bG ug qR dG mG
+canus|회색머리모란앵무|Gray-headed Lovebird|14|ha ra qa mG
+fischeri|피셔모란앵무|Fischer's Lovebird|14|hH fR nO rY zW mB
+lilianae|릴리안모란앵무|Lilian's Lovebird|13|hh fH rh zW
+nigrigenis|검은뺨모란앵무|Black-cheeked Lovebird|13|hC kK rh zW nO
+personatus|노란목모란앵무|Yellow-collared Lovebird|14|hK rY nY oY zW
+pullarius|붉은얼굴모란앵무|Red-headed Lovebird|14|fH kH tH cH mB
+roseicollis|벚꽃모란앵무|Rosy-faced Lovebird|16|fR kP tP rP lP cG mb qt
+swindernianus|검은목모란앵무|Black-collared Lovebird|13|qS oK rO mB
+taranta|검은날개모란앵무|Black-winged Lovebird|16|fR pK qR
+@Ara|macaw|macaw|bR uR aW qK
+ambiguus|큰초록금강앵무|Great Green Macaw|87|bg ug fR pB dR mb wG
+ararauna|청금강앵무|Blue-and-yellow Macaw|86|bB uY fG cB tK kY jK rY eY nB xY wB
+chloropterus|홍금강앵무|Red-and-green Macaw|92|wG sR pB dR mb #facelines
+glaucogularis|푸른목금강앵무|Blue-throated Macaw|85|bb ub rY eY tb jb fb nb kY wb xY
+macao|붉은금강앵무|Scarlet Macaw|86|wY pB sR mb qt
+militaris|초록금강앵무|Military Macaw|72|bG ug fR pB dM mb
+rubrogenys|붉은이마금강앵무|Red-fronted Macaw|60|bg ug fR cR kR sR pB qK aW #smallface
+severus|밤색이마금강앵무|Chestnut-fronted Macaw|46|bG uG fC tC pB dM
+@Anodorhynchus|macaw|macaw|bB uB qK zY aB
+glaucus|회청금강앵무|Glaucous Macaw|70|bb ub ha tS
+hyacinthinus|히아신스금강앵무|Hyacinth Macaw|100|jY
+leari|리어금강앵무|Indigo Macaw|72|hb jY ub
+@Cyanopsitta|macaw|macaw|bB qK
+spixii|스픽스금강앵무|Spix's Macaw|56|ha ub aS cb wB iY #smallface
+@Orthopsittaca|macaw|macaw|bG ug qK aY
+manilatus|붉은배금강앵무|Red-bellied Macaw|46|eM fb rG
+@Primolius|macaw|macaw|bG ug aW qK #small
+auricollis|노란목금강앵무|Yellow-collared Macaw|38|fK nY oY dR pB
+couloni|푸른머리금강앵무|Blue-headed Macaw|41|hB aS pB dM qa
+maracana|푸른날개금강앵무|Blue-winged Macaw|40|fR hb eR mR pB
+@Diopsittaca|macaw|macaw|bG ug aW #small
+nobilis|붉은어깨금강앵무|Red-shouldered Macaw|32|fb sR qK cb
+@Rhynchopsitta|conure|macaw|bG uG qK #small #noface
+pachyrhyncha|굵은부리앵무|Thick-billed Parrot|38|fR sR
+terrisi|밤색이마앵무|Maroon-fronted Parrot|41|fM sR
+@Ognorhynchus|conure|conure|bG uY qK
+icterotis|노란귀앵무|Yellow-eared Parrot|42|kY fY cG dR ug
+@Leptosittaca|conure|conure|bG ug qa
+branickii|금깃앵무|Golden-plumed Parakeet|35|kY fH dM ey
+@Guaruba|conure|conure|bY uY qa pG
+guarouba|황금앵무|Golden Parakeet|34|wY zW
+@Aratinga|conure|conure|bG ug qK zW
+auricapillus|금관앵무|Golden-capped Parakeet|30|fR cY eR mR lR pB
+jandaya|잔다야앵무|Jandaya Parakeet|30|hY uH rH fH pB mR
+maculata|유황가슴앵무|Sulphur-breasted Parakeet|30|hY uY fH wg pB
+nenday|검은두건앵무|Nanday Parakeet|30|hK rb vg tK eg pN
+solstitialis|태양앵무|Sun Parakeet|30|bY hY kH fH eH uH wY pG dO
+weddellii|회색머리코뉴어|Dusky-headed Parakeet|28|hA eg pN
+@Eupsittula|conure|conure|bG ug qt
+aurea|복숭아이마앵무|Peach-fronted Parakeet|26|fH cb zH ug qK
+cactorum|선인장앵무|Cactus Parakeet|25|kT rT uH tT qa
+canicularis|주황이마앵무|Orange-fronted Parakeet|24|fH cb zY rO
+nana|올리브목앵무|Olive-throated Parakeet|25|rO eO tT qa
+pertinax|갈색목코뉴어|Brown-throated Parakeet|25|kT tT rT fb zH eY
+@Psittacara|conure|conure|bG ug qt zW
+brevipes|소코로앵무|Socorro Parakeet|31|
+chloropterus|히스파니올라앵무|Hispaniolan Parakeet|32|sR
+erythrogenys|붉은가면앵무|Red-masked Parakeet|33|hR nG sR
+euops|쿠바앵무|Cuban Parakeet|26|#redspots
+finschi|진홍이마앵무|Crimson-fronted Parakeet|28|fR sR
+frontatus|코르디예라앵무|Cordilleran Parakeet|36|fR cR sR
+holochlorus|초록앵무|Green Parakeet|32|
+leucophthalmus|흰눈앵무|White-eyed Parakeet|33|sR #redspots
+mitratus|주교앵무|Mitred Parakeet|37|fR kR lR
+strenuus|태평양앵무|Pacific Parakeet|33|bG uG
+wagleri|붉은이마코뉴어|Scarlet-fronted Parakeet|36|fR cR
+@Thectocercus|conure|conure|bG ug qh zW
+acuticaudatus|푸른머리코뉴어|Blue-crowned Parakeet|36|cb fb kb dG xR
+@Cyanoliseus|conure|conure|bO uO qS zW
+patagonus|파타고니아앵무|Burrowing Parakeet|45|bO tT rT eY pB eH mY #redbelly
+@Enicognathus|conure|conure|bG uG qS
+ferrugineus|오스트랄앵무|Austral Parakeet|34|lR eR dM #scal
+leptorhynchus|가는부리앵무|Slender-billed Parakeet|40|lR fR dM #longbill
+@Pyrrhura|conure|smallconure|bG uG kO rT dM qS zW pB #scalbreast
+albipectus|흰목앵무|White-necked Parakeet|24|cC kH oW rY
+amazonum|산타렝앵무|Santarem Parakeet|22|cC kM lM fb rS eM
+caeruleiceps|페리하앵무|Perija Parakeet|22|fb cb kM rS eM
+calliptera|갈색가슴앵무|Brown-breasted Parakeet|23|kM sY rC qh hC
+cruentata|황토점앵무|Ochre-marked Parakeet|28|cC kR oH rb eR nH #flat
+devillei|불꽃날개앵무|Blaze-winged Parakeet|26|cT sR rO
+egregia|불타는어깨앵무|Fiery-shouldered Parakeet|25|kM sH rO eM
+emma|베네수엘라앵무|Venezuelan Parakeet|22|cS fb kM eM nb
+frontalis|밤색배앵무|Maroon-bellied Parakeet|26|rO eM kG
+griseipectus|회색가슴앵무|Gray-breasted Parakeet|22|cC kM ra eM ja
+hoematotis|붉은귀앵무|Red-eared Parakeet|25|kM rO dM
+hoffmanni|유황날개앵무|Sulphur-winged Parakeet|24|kR sY pY rG #flat
+lepida|진주앵무|Pearly Parakeet|24|hC kb rT sR
+leucotis|흰귀앵무|Maroon-faced Parakeet|22|cC kM ja fb eM
+lucianii|보나파르트앵무|Bonaparte's Parakeet|22|cC kM rT eM ja
+melanura|밤색꼬리앵무|Maroon-tailed Parakeet|24|cC rO sR
+molinae|초록뺨앵무|Green-cheeked Parakeet|26|cC kg rT eO
+orcesi|엘오로앵무|El Oro Parakeet|22|fR rG kG sR #flat
+perlata|진홍배앵무|Crimson-bellied Parakeet|24|hC kb eR rT uR sR
+pfrimeri|프리메르앵무|Pfrimer's Parakeet|22|hM kM nb eM
+picta|색동앵무|Painted Parakeet|22|cC fb kM rT eM ja
+rhodocephala|장미머리앵무|Rose-headed Parakeet|24|cR fR kM sW rG #flat
+roseifrons|장미이마앵무|Rose-fronted Parakeet|22|fR cR kR rT eM
+rupicola|검은머리코뉴어|Black-capped Parakeet|25|cK rS kG sR
+subandina|시누앵무|Subandean Parakeet|22|cC fM kM rT eM
+viridicata|산타마르타앵무|Santa Marta Parakeet|25|fR eR sH rG kM #flat
+@Myiopsitta|conure|monk|bG fa ka ta ra eg qh pN
+luchsi|절벽앵무|Cliff Parakeet|28|eY
+monachus|퀘이커앵무|Monk Parakeet|29|#scalbreast
+@Brotogeris|conure|parakeet|bG ug qt zW
+chiriri|노란날개앵무|Yellow-chevroned Parakeet|22|sY
+chrysoptera|금날개앵무|Golden-winged Parakeet|17|sH tH
+cyanoptera|코발트날개앵무|Cobalt-winged Parakeet|18|fY tH pB
+jugularis|주황턱앵무|Orange-chinned Parakeet|18|tH sT
+pyrrhoptera|회색뺨앵무|Gray-cheeked Parakeet|20|ka ta cb sH
+sanctithomae|투이앵무|Tui Parakeet|17|fY qC kY
+tirica|민무늬앵무|Plain Parakeet|23|nb
+versicolurus|흰날개앵무|White-winged Parakeet|22|sY pW
+@Bolborhynchus|conure|parakeet|bG ug qh
+ferrugineifrons|적갈이마앵무|Rufous-fronted Parakeet|19|fT lT bO
+lineola|줄무늬앵무|Barred Parakeet|16|#bar2 qh
+orbygnesius|안데스앵무|Andean Parakeet|17|
+@Psilopsiagon|conure|parakeet|bG ug qh
+aurifrons|산앵무|Mountain Parakeet|18|fY tY
+aymara|회색두건앵무|Gray-hooded Parakeet|20|cS fS ka ra ta eg
+@Forpus|parrotlet|parrotlet|bG ug qh
+coelestis|태평양꼬마앵무|Pacific Parrotlet|13|fg kg nb mB sB
+conspicillatus|안경꼬마앵무|Spectacled Parrotlet|12|zB mB sB
+crassirostris|강변꼬마앵무|Riparian Parrotlet|12|mV sB
+cyanopygius|멕시코꼬마앵무|Mexican Parrotlet|13|mb sb ug
+modestus|어두운부리꼬마앵무|Dusky-billed Parrotlet|12|bD uG qS mB sB
+passerinus|초록허리꼬마앵무|Green-rumped Parrotlet|12|mG pB
+spengeli|청록날개꼬마앵무|Turquoise-winged Parrotlet|12|mb sb
+xanthops|노란얼굴꼬마앵무|Yellow-faced Parrotlet|15|fY kY cY mB nb
+xanthopterygius|코발트허리꼬마앵무|Cobalt-rumped Parrotlet|12|mB sB
+@Nannopsittaca|parrotlet|parrotlet|bG ug qS
+dachilleae|아마존꼬마앵무|Amazonian Parrotlet|14|fb cb
+panychlora|테푸이꼬마앵무|Tepui Parrotlet|14|lY tY
+@Touit|parrotlet|parrotlet|bG ug qh
+batavicus|보라꼬리꼬마앵무|Lilac-tailed Parrotlet|14|wK sY dV hg nO #scal
+costaricensis|붉은이마꼬마앵무|Red-fronted Parrotlet|15|fR lR sR dY
+dilectissimus|푸른이마꼬마앵무|Blue-fronted Parrotlet|15|fb lR sR dY
+huetii|진홍어깨꼬마앵무|Scarlet-shouldered Parrotlet|15|fN sB dM uG
+melanonotus|갈색등꼬마앵무|Brown-backed Parrotlet|15|wC dR
+purpuratus|사파이어허리꼬마앵무|Sapphire-rumped Parrotlet|17|cO wC mB dM
+stictopterus|점박이날개꼬마앵무|Spot-winged Parrotlet|17|wC sH
+surdus|금꼬리꼬마앵무|Golden-tailed Parrotlet|16|lY dY
+@Triclaria|amazon|longamazon|bG uG qt
+malachitacea|푸른배앵무|Blue-bellied Parrot|28|eV
+@Pionopsitta|amazon|stocky|bG ug qa
+pileata|붉은모자앵무|Pileated Parrot|22|cR fR kG lR pB
+@Hapalopsittaca|amazon|stocky|bG ug qa sR pB
+amazonina|적갈얼굴앵무|Rusty-faced Parrot|23|fR kT tT cG rO
+fuertesi|남색날개앵무|Indigo-winged Parrot|23|fR cb kO rO sR pN
+melanotis|검은날개앵무|Black-winged Parrot|24|wK kK cb zb qa sG
+pyrrhops|붉은얼굴꼬마아마존|Red-faced Parrot|23|fR kR tR cG
+@Pyrilia|amazon|stocky|bG uG qh pN
+aurantiocephala|대머리앵무|Bald Parrot|23|hH aH rO qK #bald
+barrabandi|주황뺨앵무|Orange-cheeked Parrot|25|hK kH sH rO qK
+caica|검은머리목띠앵무|Caica Parrot|23|hK oT rO qh #scalbreast
+haematotis|갈색두건앵무|Brown-hooded Parrot|21|hC kR rO
+pulchra|장미얼굴앵무|Rose-faced Parrot|23|kP tP fP lP cC rO
+pyrilia|사프란머리앵무|Saffron-headed Parrot|24|hY rO sR
+vulturina|독수리머리앵무|Vulturine Parrot|23|hK oY rO aH qh #bald
+@Pionus|amazon|stocky|bG uG qh vR zW
+chalcopterus|청동날개앵무|Bronze-winged Parrot|28|bN uN tP wC qt
+fuscus|어스름앵무|Dusky Parrot|26|bC uM hS kS qS vR pB
+maximiliani|비늘머리앵무|Scaly-headed Parrot|27|hO tB qt #scalhead
+menstruus|파란머리앵무|Blue-headed Parrot|28|hB kB rB qS qS lR
+senilis|흰이마앵무|White-crowned Parrot|24|fW cW tW hN rN wT qh #scal
+sordidus|붉은부리앵무|Red-billed Parrot|28|qR rb hO bO #scalhead
+tumultuosus|얼룩얼굴앵무|Speckle-faced Parrot|28|hM kP rM qh fP #scalhead
+@Graydidascalus|amazon|stocky|bG ug qS
+brachyurus|짧은꼬리앵무|Short-tailed Parrot|23|lK #scal
+@Alipiopsitta|amazon|stocky|bG ug qa
+xanthops|노란얼굴앵무|Yellow-faced Parrot|27|hY kY cY eH zW iY #scalbreast
+@Amazona|amazon|amazon|bG ug qh sR pN zW #scal
+aestiva|푸른이마아마존앵무|Turquoise-fronted Amazon|37|fb cY kY lb tY qK
+agilis|검은부리아마존앵무|Black-billed Amazon|25|qK sG
+albifrons|흰이마아마존앵무|White-fronted Amazon|26|lR fW cb zR qY
+amazonica|주황날개아마존앵무|Orange-winged Amazon|32|fb cY kY sH
+arausiaca|붉은목아마존앵무|Red-necked Amazon|38|fb cb kb tR
+auropalliata|노란목덜미아마존앵무|Yellow-naped Amazon|36|nY qS sG
+autumnalis|붉은이마아마존앵무|Red-lored Amazon|34|fR lR kg cV
+barbadensis|노란어깨아마존앵무|Yellow-shouldered Amazon|33|fW cY kY sY
+brasiliensis|붉은꼬리아마존앵무|Red-tailed Amazon|36|fR kV tV dR
+collaria|노란부리아마존앵무|Yellow-billed Amazon|29|fW kb tP qY sG
+diadema|왕관아마존앵무|Diademed Amazon|34|lR fR cV qK
+dufresniana|푸른뺨아마존앵무|Blue-cheeked Amazon|35|fH kb tb sH
+farinosa|가루아마존앵무|Mealy Amazon|39|cg zW ug bq
+festiva|축제아마존앵무|Festive Amazon|34|lM kb mR sG qK
+finschi|보라정수리아마존앵무|Lilac-crowned Amazon|33|fM cV nV qh
+guildingii|세인트빈센트아마존앵무|St. Vincent Amazon|40|bT uT hW cY kb wO pB sH nb dY qa
+imperialis|황제아마존앵무|Imperial Amazon|46|hV uM bG kM nV
+kawalli|카왈아마존앵무|Kawall's Amazon|36|lW qS sG
+leucocephala|쿠바아마존앵무|Cuban Amazon|32|fW cW tR kR eM sG qt
+lilacina|릴라신아마존앵무|Lilacine Amazon|33|fR cV lR kg qS
+mercenarius|비늘목아마존앵무|Scaly-naped Amazon|34|nO sR qS
+ochrocephala|노란정수리아마존앵무|Yellow-crowned Amazon|35|fY cY qS
+oratrix|노란머리아마존앵무|Yellow-headed Amazon|37|hY nY
+pretrei|붉은안경아마존앵무|Red-spectacled Amazon|32|fR lR zW kG qY
+rhodocorytha|붉은이마브라질아마존앵무|Red-browed Amazon|36|fR cM kb tb lY
+tucumana|투쿠만아마존앵무|Tucuman Amazon|31|fR kG qh
+ventralis|히스파니올라아마존앵무|Hispaniolan Amazon|29|fW lW cb kK eM sG
+versicolor|세인트루시아아마존앵무|St. Lucia Amazon|43|hB fB rR eM wG kb qS
+vinacea|포도가슴아마존앵무|Vinaceous-breasted Amazon|30|lR nb rp up eM ug qR
+viridigenalis|붉은정수리아마존앵무|Red-crowned Amazon|33|fR cR nV kg
+vittata|푸에르토리코아마존앵무|Puerto Rican Amazon|29|fR sG pB
+xantholora|노란콧등아마존앵무|Yellow-lored Amazon|26|lY fW cb kR zR sR
+@Deroptyus|amazon|fan|bG ug hT qK iY
+accipitrinus|부채머리앵무|Red-fan Parrot|35|fW kT nR yR rR eB uB #scalbreast
+@Pionites|amazon|caique|bG uW qK
+leucogaster|흰배앵무|White-bellied Parrot|23|hH kY tY qh eW vY lO
+melanocephalus|검은머리앵무|Black-headed Parrot|23|cK fK lK nH kY tY eW vH qK
+@Prosopeia|aussie|longking|bG uR qS
+personata|가면빛앵무|Masked Shining-Parrot|47|fK kK lK tK uG eY rG
+splendens|진홍빛앵무|Crimson Shining-Parrot|45|hR oB wG pB
+tabuensis|붉은빛앵무|Red Shining-Parrot|45|hM uM fK oB wG pB
+@Eunymphicus|aussie|kakariki|bG ug qS
+cornutus|뿔앵무|Horned Parakeet|32|fR cR kY nY yK lK mg
+uvaeensis|우베아앵무|Ouvea Parakeet|32|fR yG lK mg kG
+@Cyanoramphus|aussie|kakariki|bG ug qa pB
+auriceps|노란정수리카카리키|Yellow-crowned Parakeet|23|fR cY
+cookii|노퍽섬카카리키|Norfolk Island Parakeet|30|cR fR kR
+forbesi|채텀카카리키|Chatham Islands Parakeet|25|fR cY kg
+hochstetteri|라이셰크카카리키|Reischek's Parakeet|28|cR fR ug bg
+malherbi|주황이마카카리키|Malherbe's Parakeet|20|fH cy
+novaezelandiae|붉은정수리카카리키|Red-crowned Parakeet|27|cR fR lR kg
+saisseti|뉴칼레도니아카카리키|New Caledonian Parakeet|27|cR fR kg uY
+unicolor|앤티퍼디스카카리키|Antipodes Parakeet|30|
+@Barnardius|aussie|rosella|bG hK uG oY qa
+zonarius|호주링넥앵무|Australian Ringneck|37|kB eY wG pB
+@Purpureicephalus|aussie|rosella|bG uP qa
+spurius|붉은정수리앵무|Red-capped Parrot|36|cR fR kg up vR mg #longbill
+@Platycercus|aussie|rosella|bR uR kB qa pB db #backscale
+adscitus|창백머리로젤라|Pale-headed Rosella|32|hy bY ub kW wB vR
+caledonicus|초록로젤라|Green Rosella|36|hY uY kB fR bD wD tB
+elegans|진홍로젤라|Crimson Rosella|36|
+eximius|동부로젤라|Eastern Rosella|30|hR kW rR eY vR bY wB ug
+icterotis|서부로젤라|Western Rosella|26|kY hR uR bG wG
+venustus|북부로젤라|Northern Rosella|29|hK kW bY uy vR wB
+@Lathamus|aussie|swift|bG ug qt
+discolor|스위프트앵무|Swift Parrot|25|fR tR cb sR lR vR
+@Northiella|aussie|parakeetAU|bO uO qa pB
+haematogaster|블루보닛앵무|Greater Bluebonnet|30|fb kb rT eR uy bT sY
+narethae|나레타블루보닛|Naretha Bluebonnet|28|fb kb rO eY vR bT
+@Psephotus|aussie|parakeetAU|bg qS
+haematonotus|붉은허리앵무|Red-rumped Parrot|27|hq rq eY mR sY uY wQ
+@Psephotellus|aussie|parakeetAU|bq uq qa pB
+chrysopterygius|금어깨앵무|Golden-shouldered Parrot|26|cK fy sY bT eR wT
+dissimilis|두건앵무|Hooded Parrot|27|cK fK lK wC sY vR
+varius|멀가앵무|Mulga Parrot|28|fY sY eR nR ug
+@Neophema|aussie|grasskeet|bO uY qS pB
+chrysogaster|주황배앵무|Orange-bellied Parrot|20|bG fB eH rg
+chrysostoma|푸른날개앵무|Blue-winged Parrot|21|fB rg eY sB wB
+elegans|우아한앵무|Elegant Parrot|23|fB bO rO
+petrophila|바위앵무|Rock Parrot|22|bO uO lb fN eY
+pulchella|터콰이즈앵무|Turquoise Parrot|20|bG fb kb lb sM wB
+splendida|진홍가슴앵무|Scarlet-chested Parrot|20|bG hB kB rR eY
+@Neopsephotus|aussie|grasskeet|bT uP qS
+bourkii|버크앵무|Bourke's Parrot|19|fb rp ep vb pB zW #scal
+@Pezoporus|aussie|ground|bG ug qh
+occidentalis|밤앵무|Night Parrot|23|#bar #flatface
+wallicus|땅앵무|Ground Parrot|30|fR #bar
+@Polytelis|aussie|longking|bG ug qR
+alexandrae|프린세스앵무|Princess Parrot|45|cb tP bO sg mV up rO
+anthopeplus|리젠트앵무|Regent Parrot|41|bY uY hY pN wY sY dN wK
+swainsonii|슈퍼브앵무|Superb Parrot|40|fY kY tY oR lY
+@Alisterus|aussie|longking|bG uR hR qR
+amboinensis|몰루카왕앵무|Moluccan King-Parrot|37|bB wG dN mB
+chloropterus|파푸아왕앵무|Papuan King-Parrot|37|bB wG sg dN nB
+scapularis|호주왕앵무|Australian King-Parrot|43|wG sg dN nB mB
+@Aprosmictus|aussie|longking|bg ug qR
+erythropterus|붉은날개앵무|Red-winged Parrot|32|sR wR mB bg pG
+jonquillaceus|올리브어깨앵무|Olive-shouldered Parrot|35|sY mB
+@Melopsittacus|aussie|budgie|bg ug hY wy nY jB qh #bar
+undulatus|사랑앵무|Budgerigar|18|
+@Psittacella|aussie|tiger|bG ug qa vR #barback
+brehmii|브렘호랑이앵무|Brehm's Tiger-Parrot|24|hC oY
+madaraszi|마다라스호랑이앵무|Madarasz's Tiger-Parrot|14|hO
+modesta|소박한호랑이앵무|Modest Tiger-Parrot|14|hC rC
+picta|색동호랑이앵무|Painted Tiger-Parrot|19|hC cT oY kb rb
+@Chalcopsitta|lory|lory|bK uK qK
+atra|검은로리|Black Lory|32|mN
+cardinalis|진홍로리|Cardinal Lory|31|bR uR qH wM #scal
+duivenbodei|갈색로리|Brown Lory|31|bC uC fY kY tY sY mV
+fuscata|어스름로리|Dusky Lory|25|bC uC rH eH mW qH #band
+scintillata|노란줄로리|Yellow-streaked Lory|31|fR lR kK bG uG eR #streak
+@Lorius|lory|lory|bR uR wG qH cK
+albidinucha|흰목덜미로리|White-naped Lory|26|nW
+chlorocercus|노란턱받이로리|Yellow-bibbed Lory|28|oY dG
+domicella|보라목덜미로리|Purple-naped Lory|28|nV oY
+garrulus|수다쟁이로리|Chattering Lory|30|cR sY
+hypoinochrous|보라배로리|Purple-bellied Lory|26|eN
+lory|검은머리로리|Black-capped Lory|31|eN nN rR oN
+@Trichoglossus|lory|lorikeet|bG ug qR
+borneus|붉은로리|Red Lory|31|bR uR pK qH vB #lory
+capistratus|금잔화로리킷|Marigold Lorikeet|27|hB oY rH eD
+chlorolepidotus|비늘가슴로리킷|Scaly-breasted Lorikeet|23|#scalyellow
+concinnus|사향로리킷|Musk Lorikeet|22|fR kR cb qK sY
+cyanogenius|검은날개로리|Black-winged Lory|30|bR uR kB pK wK qH #lory
+euteles|올리브머리로리킷|Olive-headed Lorikeet|25|hO oG
+flavoviridis|술라로리킷|Sula Lorikeet|21|hO uY #scal
+forsteni|노을로리킷|Sunset Lorikeet|24|hN rR eN oY
+haematodus|코코넛로리킷|Coconut Lorikeet|26|hB rR eG oY #scalbreast
+histrio|붉푸른로리|Red-and-blue Lory|31|bR uR oB rB pK qH lB #lory
+iris|아이리스로리킷|Iris Lorikeet|20|fR cR kV oY #scalbreast
+johnstoniae|민다나오로리킷|Mindanao Lorikeet|20|fR kR lM uy #scalbreast
+meyeri|노란뺨로리킷|Yellow-cheeked Lorikeet|17|kY uy cO #scalbreast
+moluccanus|무지개로리킷|Rainbow Lorikeet|30|hB rH eN oY vg
+ornatus|장식로리킷|Ornate Lorikeet|25|cN kH rR tR nY eg #scalbreast
+reticulatus|푸른줄로리|Blue-streaked Lory|31|bR uR kB nB qH pK #lory
+rosenbergii|비악로리킷|Biak Lorikeet|28|hB oY rR eN #scalbreast
+rubiginosus|폰페이로리킷|Pohnpei Lorikeet|24|bM uM dO qH
+rubritorquis|붉은목로리킷|Red-collared Lorikeet|29|hB nH oH rH eK
+semilarvatus|푸른귀로리|Blue-eared Lory|24|bR uR kB tB eB qH pK #lory
+squamatus|보라목로리|Violet-necked Lory|27|bR uR oV eV qH pK #lory
+weberi|잎새로리킷|Leaf Lorikeet|23|hG fg rg
+@Psitteuteles|lory|lorikeet|bG ug qK
+porphyrocephalus|보라정수리로리킷|Purple-crowned Lorikeet|16|fR cN kH rb eb
+pusillus|꼬마로리킷|Little Lorikeet|15|fR lR tR
+versicolor|알록달록로리킷|Varied Lorikeet|19|fR cR lR rP kg qH #streak
+@Glossoptilus|lory|lorikeet|bG ug qK
+goldiei|골디로리킷|Goldie's Lorikeet|19|fR cR kP nB #streak
+@Vini|lory|vini|bG ug qH
+amabilis|피지로리킷|Red-throated Lorikeet|18|tR oY
+australis|푸른정수리로리킷|Blue-crowned Lorikeet|19|cB tR eR
+diadema|뉴칼레도니아로리킷|New Caledonian Lorikeet|18|cB kY tY vR
+kuhlii|쿨로리킷|Kuhl's Lorikeet|19|uR cg kR tR nB dR
+margarethae|공작부인로리킷|Duchess Lorikeet|20|bG uR fR hR cK oY kR wG
+meeki|미크로리킷|Meek's Lorikeet|16|cS
+palmarum|야자로리킷|Palm Lorikeet|17|lR tR
+peruviana|타히티푸른로리킷|Blue Lorikeet|18|bN uN tW kW rW cN
+rubrigularis|붉은턱로리킷|Red-chinned Lorikeet|17|tR
+solitaria|목깃로리|Collared Lory|20|uR cp kR nG oG bG fN eN
+stepheni|스티븐로리킷|Stephen's Lorikeet|19|uR kR rR cg oV
+ultramarina|울트라마린로리킷|Ultramarine Lorikeet|18|bb uW cB kW #scalbreast
+@Charmosyna|lory|streamer|bR uR qH wG
+josefinae|조세핀로리킷|Josephine's Lorikeet|24|cK nb eK
+multistriata|줄무늬로리킷|Striated Lorikeet|18|bG uG nT vR #streak
+papou|서파푸아로리킷|West Papuan Lorikeet|40|cK nb eK dY
+stellae|스텔라로리킷|Stella's Lorikeet|40|cK nB eK dH
+@Charminetta|lory|lorikeet|bG ug qH
+wilhelminae|피그미로리킷|Pygmy Lorikeet|11|cM hC mR #streak
+@Charmosynopsis|lory|lorikeet|bR uR qH wG
+pulchella|요정로리킷|Fairy Lorikeet|18|nN eg #streak
+toxopei|푸른이마로리킷|Blue-fronted Lorikeet|16|bg ug fb tY
+@Hypocharmosyna|lory|lorikeet|bG ug qH
+placentis|붉은옆구리로리킷|Red-flanked Lorikeet|17|fY kB tR eg
+rubronotata|붉은이마로리킷|Red-fronted Lorikeet|17|fR kB tg
+@Oreopsittacus|lory|lorikeet|bG ug qK
+arfaki|자두얼굴로리킷|Plum-faced Lorikeet|15|cR fR kV eR
+@Neopsittacus|lory|lorikeet|bG uR qY
+musschenbroekii|노란부리로리킷|Yellow-billed Lorikeet|23|hO rR eR #streak
+pullicauda|주황부리로리킷|Orange-billed Lorikeet|18|hg rR eR qH
+@Cyclopsitta|lory|fig|bG ug qK
+desmarestii|큰무화과앵무|Large Fig-Parrot|19|hH cH kY oB rY fR
+diophthalma|두눈무화과앵무|Double-eyed Fig-Parrot|14|fR kR lb jB
+edwardsii|에드워즈무화과앵무|Edwards's Fig-Parrot|18|cg kR rR lN uR eG
+salvadorii|살바도리무화과앵무|Salvadori's Fig-Parrot|19|kY rR cg oK eG
+@Nannopsittacus|lory|fig|bG ug qK
+gulielmitertii|푸른이마무화과앵무|Blue-fronted Fig-Parrot|13|fB cB kY rH uH
+melanogenia|검은뺨무화과앵무|Dusky-cheeked Fig-Parrot|13|kK rH uH cB tW
+nigrifrons|검은이마무화과앵무|Black-fronted Fig-Parrot|13|fK cK kY rH uH
+@Bolbopsittacus|asia|fig|bG ug qa
+lunulatus|과이아베로|Guaiabero|15|kb oB mg
+@Loriculus|asia|hanging|bG ug qK mR
+amabilis|몰루카매달리기앵무|Moluccan Hanging-Parrot|11|cR fR tR
+aurantiifrons|파푸아매달리기앵무|Papuan Hanging-Parrot|10|fY tR
+beryllinus|스리랑카매달리기앵무|Sri Lanka Hanging-Parrot|13|cR fR nH qh tb
+bonapartei|검은부리매달리기앵무|Black-billed Hanging-Parrot|14|cR fR nH tR
+camiguinensis|카미긴매달리기앵무|Camiguin Hanging-Parrot|14|cR fR tb kb
+catamene|상이헤매달리기앵무|Sangihe Hanging-Parrot|12|fR cR tR vR
+exilis|꼬마매달리기앵무|Pygmy Hanging-Parrot|10|tR qR
+flosculus|월리스매달리기앵무|Wallace's Hanging-Parrot|12|tR qR
+galgulus|푸른정수리매달리기앵무|Blue-crowned Hanging-Parrot|12|cB tR wY sG wG
+philippensis|필리핀매달리기앵무|Philippine Hanging-Parrot|14|fR tR cY qR
+pusillus|노란목매달리기앵무|Yellow-throated Hanging-Parrot|12|tY qH
+sclateri|술라매달리기앵무|Sula Hanging-Parrot|12|fH tR wT wR
+stigmatus|술라웨시매달리기앵무|Sulawesi Hanging-Parrot|15|cR fR tR
+tener|초록이마매달리기앵무|Green-fronted Hanging-Parrot|10|tH mg
+vernalis|봄매달리기앵무|Vernal Hanging-Parrot|14|tb qR
+@Prioniturus|asia|racquet|bG ug qa
+discurus|푸른정수리라켓앵무|Blue-crowned Racquet-tail|29|cb
+flavicans|노란가슴라켓앵무|Yellow-breasted Racquet-tail|37|cb rY oY
+luconensis|초록라켓앵무|Green Racquet-tail|29|bg ug
+mada|부루라켓앵무|Buru Racquet-tail|32|nV wV mV
+mindorensis|민도로라켓앵무|Mindoro Racquet-tail|28|cb fb kb
+montanus|루손라켓앵무|Luzon Racquet-tail|30|cR fb kb
+platenae|푸른머리라켓앵무|Blue-headed Racquet-tail|28|hb rb ub
+platurus|금등라켓앵무|Golden-mantled Racquet-tail|28|cR nb wA oH
+verticalis|푸른날개라켓앵무|Blue-winged Racquet-tail|30|cB fB #reddot
+waterstradti|민다나오라켓앵무|Mindanao Racquet-tail|30|fb kb bO
+@Eclectus|asia|eclectus|bG uG qH pB vR xK
+cornelia|숨바뉴기니아앵무|Sumba Eclectus|37|
+polychloros|뉴기니아앵무|Papuan Eclectus|37|
+riedeli|타님바르뉴기니아앵무|Tanimbar Eclectus|33|xY
+roratus|몰루카뉴기니아앵무|Moluccan Eclectus|37|
+@Geoffroyus|asia|stocky|bG ug qH
+geoffroyi|붉은뺨앵무|Red-cheeked Parrot|21|fR kR tR cV nV
+heteroclitus|노래앵무|Singing Parrot|25|hY oV qY
+simplex|푸른목깃앵무|Blue-collared Parrot|22|oB qS
+@Tanygnathus|asia|bigbill|bG ug qR
+everetti|푸른등앵무|Blue-backed Parrot|32|wG mB bG
+gramineus|검은콧등앵무|Black-lored Parrot|40|lK cb
+lucionensis|푸른목덜미앵무|Blue-naped Parrot|31|cb nb wO sK
+megalorynchos|큰부리앵무|Great-billed Parrot|41|sK pB #streakwing mb eY
+sumatranus|푸른허리앵무|Azure-rumped Parrot|32|mb wG
+@Psittinus|asia|stocky|bO ug qR
+abbotti|시메울루에앵무|Simeulue Parrot|24|cb kb lK wG
+cyanurus|푸른허리꼬마앵무|Blue-rumped Parrot|18|hb wS uO sM mB
+@Psittacula|asia|ring|bG ug jK qR dq oq
+alexandri|붉은가슴앵무|Red-breasted Parakeet|34|ha rp up vg lK
+calthrapae|레이어드앵무|Layard's Parakeet|30|hS jK oG bQ wG
+caniceps|니코바르앵무|Nicobar Parakeet|58|ha lK ug
+columboides|말라바르앵무|Malabar Parakeet|37|hS oK bS ua wQ jK
+cyanocephala|자두머리앵무|Plum-headed Parakeet|34|hP kP cP nV oK sM qY
+derbiana|더비앵무|Derbyan Parakeet|47|hV rV uV vg lK sg
+eques|메아리앵무|Echo Parakeet|38|oP qR
+eupatria|알렉산더앵무|Alexandrine Parakeet|58|oP sM #bigbill
+finschii|회색머리앵무|Gray-headed Parakeet|37|hS oK sM qY
+himalayana|잿빛머리앵무|Slaty-headed Parakeet|40|hS oK sM xY
+krameri|장미목도리앵무|Rose-ringed Parakeet|40|oP
+longicauda|긴꼬리앵무|Long-tailed Parakeet|42|kP nP cG lP ug wb
+roseata|꽃머리앵무|Blossom-headed Parakeet|33|hp kp cV oK sM qY
+@Psittrichas|asia|vulturine|bK uR qK aK
+fulgidus|독수리앵무|Pesquet's Parrot|46|wK sR eR rK #scalbreast #bald
+@Micropsitta|asia|pygmy|bG ug qa
+bruijnii|붉은가슴피그미앵무|Red-breasted Pygmy-Parrot|9|cH kH tH rR eR oB
+finschii|핀슈피그미앵무|Finsch's Pygmy-Parrot|9|cb eH
+geelvinkiana|헤일빙크피그미앵무|Geelvink Pygmy-Parrot|9|cC kC rY uY
+keiensis|노란모자피그미앵무|Yellow-capped Pygmy-Parrot|9|cY kT
+meeki|미크피그미앵무|Meek's Pygmy-Parrot|10|cC kC ry uy
+pusio|담황얼굴피그미앵무|Buff-faced Pygmy-Parrot|8|fT kT cb ug
