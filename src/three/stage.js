@@ -14,19 +14,30 @@ function barkTexture() {
   const t = new THREE.CanvasTexture(cv); t.colorSpace = THREE.SRGBColorSpace; t.wrapS = THREE.MirroredRepeatWrapping; t.wrapT = THREE.RepeatWrapping; t.anisotropy = 4; return t;
 }
 
+// 초점이 나간 숲 배경: 아주 작은 그림을 크게 늘려 만든다
+function forest() {
+  const cv = document.createElement('canvas'); cv.width = 96; cv.height = 64; const g = cv.getContext('2d');
+  const bg = g.createLinearGradient(0, 0, 0, 64); bg.addColorStop(0, '#eef6d2'); bg.addColorStop(0.55, '#cfe39d'); bg.addColorStop(1, '#8fb95e'); g.fillStyle = bg; g.fillRect(0, 0, 96, 64);
+  let s = 11; const r = () => ((s = (s * 16807) % 2147483647) / 2147483647);
+  for (let i = 0; i < 70; i++) { const x = r() * 96, y = r() * 64, d = 3 + r() * 13; const c = ['255,255,240', '170,205,100', '226,238,160', '120,170,80', '250,240,170'][Math.floor(r() * 5)]; const q = g.createRadialGradient(x, y, 0, x, y, d); q.addColorStop(0, `rgba(${c},.55)`); q.addColorStop(0.7, `rgba(${c},.3)`); q.addColorStop(1, `rgba(${c},0)`); g.fillStyle = q; g.fillRect(0, 0, 96, 64); }
+  const big = document.createElement('canvas'); big.width = 1024; big.height = 683; const b = big.getContext('2d'); b.imageSmoothingQuality = 'high'; b.drawImage(cv, 0, 0, 1024, 683);
+  const t = new THREE.CanvasTexture(big); t.colorSpace = THREE.SRGBColorSpace; return t;
+}
+
 export class Stage {
   constructor(el, { onPick }) {
     this.el = el; this.onPick = onPick; this.birds = new Map(); this.order = []; this.clock = new THREE.Clock(); this.sel = null;
     const mobile = matchMedia('(pointer: coarse)').matches;
     this.quality = mobile ? 0.6 : 1;
-    const r = (this.renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true, powerPreference: 'high-performance' }));
+    const r = (this.renderer = new THREE.WebGLRenderer({ antialias: true, powerPreference: 'high-performance' }));
     r.setPixelRatio(Math.min(devicePixelRatio, 2)); r.shadowMap.enabled = true; r.shadowMap.type = THREE.PCFSoftShadowMap;
     r.toneMapping = THREE.NeutralToneMapping; r.toneMappingExposure = 1.02;
+    r.domElement.style.background = '#000'; // 깃 가장자리의 반투명 값으로 페이지 바탕이 비치지 않게 한다
     el.appendChild(r.domElement);
-    const s = (this.scene = new THREE.Scene());
+    const s = (this.scene = new THREE.Scene()); s.background = forest();
     const pm = new THREE.PMREMGenerator(r); s.environment = pm.fromScene(new RoomEnvironment(), 0.04).texture; s.environmentIntensity = 0.45; pm.dispose();
-    s.add(new THREE.HemisphereLight('#f4fbff', '#8fa65a', 1.35));
-    const key = new THREE.DirectionalLight('#fff3d9', 2.5); key.position.set(3.5, 7, 6); key.castShadow = true;
+    s.add(new THREE.HemisphereLight('#f4fbff', '#7f9a4a', 1.0));
+    const key = new THREE.DirectionalLight('#fff1d6', 2.7); key.position.set(3.5, 7, 6); key.castShadow = true;
     key.shadow.mapSize.set(mobile ? 1024 : 2048, mobile ? 1024 : 2048); key.shadow.bias = -0.0006; key.shadow.normalBias = 0.025; key.shadow.radius = 5; s.add(key, key.target); this.key = key;
     const rim = new THREE.DirectionalLight('#dff6c8', 1.5); rim.position.set(-5, 4, -6); s.add(rim);
     this.cam = new THREE.PerspectiveCamera(26, 1, 0.1, 100);
@@ -65,11 +76,11 @@ export class Stage {
 
   layout() {
     const ps = this.order.map((id) => this.birds.get(id)); if (!ps.length) return;
-    const w = ps.map((p) => 1.32 * p.look.scale * Math.max(1, p.look.form.fat)); const total = w.reduce((a, b) => a + b, 0);
+    const w = ps.map((p) => 1.2 * p.look.scale * Math.max(1, p.look.form.fat)); const total = w.reduce((a, b) => a + b, 0);
     let x = -total / 2;
     ps.forEach((p, i) => { p.root.position.x = x + w[i] / 2; x += w[i]; const m = (i - (ps.length - 1) / 2) / Math.max(1, ps.length - 1); p.root.rotation.y = ps.length === 1 ? 0.55 : -m * 0.9 + (ps.length % 2 && Math.abs(m) < 0.01 ? 0.42 : 0); });
     this.fitW = total + 0.5; this.top = Math.max(...ps.map((p) => p.height * p.look.scale));
-    this.bottom = -Math.min(1.5, Math.max(...ps.map((p) => Math.max(0.35, (p.tailLen - 0.3) * 0.72 * p.look.scale))));
+    this.bottom = -Math.min(1.5, Math.max(...ps.map((p) => Math.max(0.35, p.drop * p.look.scale))));
     if (this.perch) { this.scene.remove(this.perch); this.perch.geometry.dispose(); }
     // 발 두께에 맞춰 가지를 만든다. 발은 y=0 위에 놓인다.
     const L = total / 2 + 9, pts = [];

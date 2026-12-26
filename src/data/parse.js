@@ -2,10 +2,10 @@ import { ARCH } from './archetypes.js';
 
 // 깃털 색 약호
 export const COL = {
-  G: '#2f9440', g: '#7cc142', D: '#1d5a30', O: '#6f8236', Y: '#fbd01c', y: '#f7ec9c', R: '#d8202b', M: '#74202c',
-  P: '#e8849a', p: '#f3b7c0', V: '#5b3a94', B: '#1c5fcb', b: '#4bb4e6', N: '#1b2c74', K: '#1d1c22', W: '#f7f5ef',
-  A: '#95999e', a: '#cbced1', S: '#565d68', T: '#97704c', t: '#dcc092', C: '#54402f', H: '#f2801f', h: '#f8b283',
-  Q: '#1c8e80', q: '#46c1a4', o: '#f2857a', c: '#45b8d6', v: '#6489e6', e: '#b3b8be', f: '#fbdccb',
+  G: '#3b8a35', g: '#8bba3c', D: '#24572d', O: '#6f8236', Y: '#f3c81e', y: '#f7ec9c', R: '#c62329', M: '#74202c',
+  P: '#e8849a', p: '#f3b7c0', V: '#5b3a94', B: '#2b62b9', b: '#4bb4e6', N: '#1b2c74', K: '#1d1c22', W: '#f7f5ef',
+  A: '#95999e', a: '#cbced1', S: '#565d68', T: '#97704c', t: '#dcc092', C: '#54402f', H: '#ea7a22', h: '#f8b283',
+  Q: '#1c8e80', q: '#46c1a4', o: '#f2857a', c: '#4fb3cf', v: '#6489e6', e: '#b3b8be', f: '#fbdccb',
 };
 
 const parseSpec = (str, into) => {
@@ -42,7 +42,7 @@ export function describe(sp, variantSpec = '') {
   const isGreen = s.b === COL.G;
   c.b = s.b;
   c.u = s.u ?? mix(s.b, '#ffffff', 0.15);
-  if (isGreen && c.u === COL.g) c.u = '#5cb043';
+  if (isGreen && c.u === COL.g) c.u = '#69a63a';
   c.h = s.h ?? s.b;
   c.c = s.c ?? c.h; c.f = s.f ?? c.c; c.n = s.n ?? (s.h ? c.h : s.b);
   c.k = s.k ?? c.h; c.l = s.l ?? s.f ?? (s.k && s.k === s.t ? s.k : c.h); c.t = s.t ?? s.h ?? c.u;

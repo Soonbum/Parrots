@@ -20,15 +20,6 @@ const MIC = {
   failed: '마이크를 켜지 못했어요. 다른 앱이 마이크를 쓰고 있는지 확인해 주세요.',
 };
 
-// 초점이 나간 숲 배경: 아주 작은 그림을 크게 늘려 만든다
-function forest() {
-  const cv = document.createElement('canvas'); cv.width = 96; cv.height = 64; const g = cv.getContext('2d');
-  const bg = g.createLinearGradient(0, 0, 0, 64); bg.addColorStop(0, '#eef6d2'); bg.addColorStop(0.55, '#cfe39d'); bg.addColorStop(1, '#8fb95e'); g.fillStyle = bg; g.fillRect(0, 0, 96, 64);
-  let s = 11; const r = () => ((s = (s * 16807) % 2147483647) / 2147483647);
-  for (let i = 0; i < 70; i++) { const x = r() * 96, y = r() * 64, d = 3 + r() * 13; const c = ['255,255,240', '170,205,100', '226,238,160', '120,170,80', '250,240,170'][Math.floor(r() * 5)]; const q = g.createRadialGradient(x, y, 0, x, y, d); q.addColorStop(0, `rgba(${c},.55)`); q.addColorStop(0.7, `rgba(${c},.3)`); q.addColorStop(1, `rgba(${c},0)`); g.fillStyle = q; g.fillRect(0, 0, 96, 64); }
-  return `url(${cv.toDataURL()})`;
-}
-
 export default function App() {
   const host = useRef(null), stage = useRef(null), ring = useRef(null);
   const [audio] = useState(() => new ParrotAudio());
@@ -68,7 +59,7 @@ export default function App() {
   const variants = VARIANTS[cur.sid];
   return (
     <div className="app">
-      <main className="stage" style={{ backgroundImage: useMemo(forest, []) }}>
+      <main className="stage">
         <div className="canvas" ref={host} role="img" aria-label={`가지에 앉은 앵무새: ${full.map((b) => b.sp.ko).join(', ')}`} />
         {glError && <p className="glerr">3D 화면을 열 수 없어요. 브라우저 설정에서 하드웨어 가속을 켜거나 다른 브라우저에서 열어 주세요.</p>}
         <h1>따라쟁이 앵무새</h1>

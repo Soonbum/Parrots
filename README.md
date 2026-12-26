@@ -18,6 +18,7 @@
 | --- | --- | --- |
 | 새 자료 | `tools/species.src.txt`, `src/data/` | 종별 이름, 몸길이, 부위별 깃털 색 약호, 체형 |
 | 3D 모델 | `src/three/parrot.js` | 자료를 읽어 몸통, 날개, 부리, 볏, 꼬리를 코드로 생성 |
+| 깃털 | `src/three/feathers.js` | 깃털 조각 수천 장을 표면 결을 따라 겹쳐 덮음 |
 | 음색 | `src/audio/dsp.js` | PSOLA로 음높이와 성도 길이를 따로 바꾸고 거칠기와 울림을 더함 |
 | 마이크 | `src/audio/engine.js` | 말의 시작과 끝을 알아채고 새들이 차례로 재생 |
 

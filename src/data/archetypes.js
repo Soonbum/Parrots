@@ -44,7 +44,7 @@ export const ARCH = {
   parakeetAU:   { form: F(1.0, 0.11, 'point', 0.94, 0.75, 0.95), voice: { ...flutyV, f0: 580, fm: 1.52, desc: '휘익 부는 맑은 소리' } },
   grasskeet:    { form: F(0.9, 0.09, 'point', 0.96, 0.68, 0.95), voice: { ...flutyV, f0: 700, fm: 1.65, ref: 21, desc: '아주 여리고 잔잔한 소리' } },
   ground:       { form: F(1.05, 0.1, 'point', 0.95, 0.75, 1.0), voice: { ...flutyV, f0: 640, desc: '종처럼 짧고 맑은 소리' } },
-  budgie:       { form: F(0.95, 0.09, 'point', 1.12, 0.66, 0.96), voice: V(640, 1.68, 0.26, 105, 620, 3700, 1.9, 1.32, 1.2, 'chirp', 18, '빠르게 웅얼거리는 작은 소리') },
+  budgie:       { form: F(0.95, 0.09, 'point', 1.05, 0.72, 1.02), voice: V(640, 1.68, 0.26, 105, 620, 3700, 1.9, 1.32, 1.2, 'chirp', 18, '빠르게 웅얼거리는 작은 소리') },
   tiger:        { form: F(0.5, 0.14, 'round', 1.05, 0.95, 1.05), voice: { ...tinyV, f0: 520, fm: 1.5, ref: 19, desc: '낮게 삐익 하는 소리' } },
   lory:         { form: F(0.5, 0.15, 'round', 1.0, 0.9, 1.02), voice: loryV },
   lorikeet:     { form: F(0.85, 0.11, 'point', 0.98, 0.85, 0.97), voice: { ...loryV, f0: 500 } },
