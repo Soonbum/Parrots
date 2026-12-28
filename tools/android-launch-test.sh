@@ -1,44 +1,49 @@
 #!/usr/bin/env bash
-# 가상 기기에 APK를 설치하고 켠 뒤, 화면 글자를 읽어 첫 화면·마이크 권한 창·듣기 상태를 확인한다
+# 가상 기기에 APK를 설치해 켜고, 마이크 권한 창과 녹음 시작·정지를 안드로이드 시스템 상태로 확인한다.
+# (새들이 계속 움직여 화면 글자를 읽는 방식은 자주 실패한다)
 set -u
 P=io.github.soonbum.parrots
 FAIL=0
 mkdir -p shots
-# 화면에 보이는 글자와 패키지를 한 줄로 모은다
-texts() { adb shell rm -f /sdcard/ui.xml; adb shell uiautomator dump /sdcard/ui.xml >/dev/null 2>&1; adb exec-out cat /sdcard/ui.xml > "shots/$1.xml"; adb exec-out screencap -p > "shots/$1.png"; grep -oE '(text|content-desc|package)="[^"]+"' "shots/$1.xml" | sort -u | tr '\n' ' '; }
-# want 이름 찾을글자 제한횟수
-want() {
-  local t=''
-  for _ in $(seq 1 "$3"); do t=$(texts "$1"); if grep -qE "$2" <<< "$t"; then echo "::notice title=$1::통과 ($2)"; return 0; fi; sleep 5; done
-  echo "::error title=$1::'$2' 없음. 화면: ${t:0:900}"; FAIL=1; return 1
-}
-tapmic() { # 마이크 버튼의 실제 위치를 화면 정보에서 찾아 누른다
-  local b; b=$(grep -oE '<node[^>]*(text|content-desc)="마이크 켜기"[^>]*>' "shots/$1.xml" | grep -oE 'bounds="[^"]+"' | head -1 | grep -oE '[0-9]+' | tr '\n' ' ')
-  read -r x1 y1 x2 y2 <<< "$b"
-  echo "::notice title=마이크 버튼::$b"
-  adb shell input tap $(((x1 + x2) / 2)) $(((y1 + y2) / 2))
+recording() { adb shell dumpsys audio | grep -qE "^ *session:.*pack:$P"; }
+silent() { ! recording; }
+asking() { adb shell dumpsys window | grep mCurrentFocus | grep -qi permissioncontroller; }
+front() { adb shell dumpsys window | grep mCurrentFocus | grep -q "$P/"; }
+shot() { adb exec-out screencap -p > "shots/$1.png"; }
+read -r W H <<< "$(adb shell wm size | tail -1 | sed 's/.*: //; s/x/ /' | tr -d '\r')"
+tapmic() { adb shell input tap $((W / 2)) $((H * 855 / 1000)); } # 마이크 버튼: 1080x2400에서 (540, 2053)
+# check 이름 조건 [다시 누를 동작]: 최대 3분 기다린다
+check() {
+  for i in $(seq 1 36); do
+    if $2; then shot "$1"; echo "::notice title=$1::통과"; return; fi
+    [ -n "${3:-}" ] && [ $((i % 9)) = 0 ] && $3
+    sleep 5
+  done
+  shot "$1"; echo "::error title=$1::실패. $(adb shell dumpsys window | grep mCurrentFocus)"; FAIL=1
 }
 # 느린 가상 기기에서 다른 앱의 "응답 없음" 창이 화면을 가리지 않게 한다
 adb shell settings put global hide_error_dialogs 1
-adb shell input keyevent KEYCODE_HOME; sleep 40
-adb shell am broadcast -a android.intent.action.CLOSE_SYSTEM_DIALOGS >/dev/null 2>&1
+adb shell input keyevent KEYCODE_HOME
+sleep 40
 adb install Parrots.apk || exit 1
 adb logcat -c
 adb shell am start -W -n $P/.MainActivity
-want 1-start '마이크 켜기' 24 && tapmic 1-start
-want 2-permission 'permissioncontroller' 12
+check 1-start front
+sleep 45; shot 1-start; tapmic
+check 2-permission asking tapmic
 adb shell am force-stop $P
 adb shell pm grant $P android.permission.RECORD_AUDIO
 adb shell am start -W -n $P/.MainActivity
-want 3-restart '마이크 켜기' 24 && tapmic 3-restart
-# 듣는 동안에는 화면이 계속 움직여 글자를 읽기 어렵다. 시스템의 녹음 목록으로 확인한다
-R=''; for _ in $(seq 1 12); do R=$(adb shell dumpsys audio | grep -F "$P" | grep -iE 'rec (start|update)|riid|session' | tail -2 | tr '\n' ' '); [ -n "$R" ] && break; sleep 5; done
-adb exec-out screencap -p > shots/4-listening.png
-if [ -n "$R" ]; then echo "::notice title=4-listening::녹음 중 ${R:0:400}"; else echo "::error title=4-listening::녹음 기록 없음. $(adb shell dumpsys audio | grep -iA12 'RecordActivityMonitor' | head -14 | tr '\n' ' ')"; FAIL=1; fi
-# 다시 눌러 끄면 처음 상태로 돌아와야 한다(화면이 멈추지 않았다는 뜻)
-sleep 3; tapmic 3-restart
-want 5-stopped '마이크 켜기' 24
+sleep 45; tapmic
+check 3-listening recording tapmic
+sleep 5; tapmic
+check 4-mic-off silent
+sleep 5; tapmic
+check 5-listening-again recording tapmic
+adb shell input keyevent KEYCODE_HOME
+check 6-background-mic-off silent
 adb logcat -d > shots/logcat.txt
-if grep -E "FATAL EXCEPTION|Capacitor/Console.*(Error|Uncaught)" shots/logcat.txt; then echo "::error title=오류 기록::$(grep -E 'FATAL EXCEPTION|Capacitor/Console.*(Error|Uncaught)' shots/logcat.txt | head -3 | tr '\n' ' ')"; FAIL=1; fi
+E='FATAL EXCEPTION|Capacitor/Console.*(Error|Uncaught)'
+if grep -qE "$E" shots/logcat.txt; then echo "::error title=오류 기록::$(grep -E "$E" shots/logcat.txt | head -3 | tr '\n' ' ')"; FAIL=1; fi
 adb shell pidof $P >/dev/null || { echo "::error::앱이 꺼졌음"; FAIL=1; }
 exit $FAIL
