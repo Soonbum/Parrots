@@ -5,7 +5,7 @@ P=io.github.soonbum.parrots
 FAIL=0
 mkdir -p shots
 # 화면에 보이는 글자와 패키지를 한 줄로 모은다
-texts() { adb shell uiautomator dump /sdcard/ui.xml >/dev/null 2>&1; adb exec-out cat /sdcard/ui.xml > "shots/$1.xml"; adb exec-out screencap -p > "shots/$1.png"; grep -oE '(text|content-desc|package)="[^"]+"' "shots/$1.xml" | sort -u | tr '\n' ' '; }
+texts() { adb shell rm -f /sdcard/ui.xml; adb shell uiautomator dump /sdcard/ui.xml >/dev/null 2>&1; adb exec-out cat /sdcard/ui.xml > "shots/$1.xml"; adb exec-out screencap -p > "shots/$1.png"; grep -oE '(text|content-desc|package)="[^"]+"' "shots/$1.xml" | sort -u | tr '\n' ' '; }
 # want 이름 찾을글자 제한횟수
 want() {
   local t=''
@@ -18,6 +18,10 @@ tapmic() { # 마이크 버튼의 실제 위치를 화면 정보에서 찾아 누
   echo "::notice title=마이크 버튼::$b"
   adb shell input tap $(((x1 + x2) / 2)) $(((y1 + y2) / 2))
 }
+# 느린 가상 기기에서 다른 앱의 "응답 없음" 창이 화면을 가리지 않게 한다
+adb shell settings put global hide_error_dialogs 1
+adb shell input keyevent KEYCODE_HOME; sleep 40
+adb shell am broadcast -a android.intent.action.CLOSE_SYSTEM_DIALOGS >/dev/null 2>&1
 adb install Parrots.apk || exit 1
 adb logcat -c
 adb shell am start -W -n $P/.MainActivity
