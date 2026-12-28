@@ -6,7 +6,9 @@
 
 ## 안드로이드 앱(APK)
 
-`main`에 올릴 때마다 GitHub Actions의 `안드로이드 APK` 작업이 `Parrots.apk`를 만듭니다. 실행 결과 화면 아래 Artifacts의 `Parrots-apk`에서 받을 수 있습니다(GitHub 로그인 필요, 압축을 풀어 설치). 안드로이드 7.0 이상에서 인터넷 없이 실행됩니다.
+내려받기: https://github.com/Soonbum/Parrots/releases/latest/download/Parrots.apk
+
+휴대폰에서 위 주소를 열어 설치합니다. 안드로이드 7.0 이상에서 인터넷 없이 실행됩니다. `main`에 올릴 때마다 GitHub Actions가 APK를 만들고, 가상 기기 점검을 통과하면 이 파일을 새 버전으로 바꿉니다.
 
 웹 화면을 Capacitor로 감싼 앱입니다. 서명 열쇠 `android/app/sideload.keystore`는 직접 설치용으로 공개된 것이니, 스토어에 올릴 때는 새 열쇠를 만들어 저장소 밖에 보관하세요.
 

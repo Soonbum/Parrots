@@ -68,3 +68,32 @@ jobs:
         with:
           name: launch-test
           path: shots
+
+  # 점검을 통과한 APK로 Releases의 파일을 바꾼다. 내려받는 주소는 늘 같다
+  release:
+    needs: launch-test
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      TITLE: 따라쟁이 앵무새 1.0.${{ github.run_number }}
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: Parrots-apk
+      - run: |
+          cat > notes.md <<EOF
+          안드로이드 7.0 이상에서 \`Parrots.apk\`를 받아 설치하세요. 이미 설치했다면 그대로 덮어 설치하면 됩니다.
+
+          \`main\`이 바뀔 때마다 이 파일이 새 버전으로 바뀝니다. 기준 커밋: ${GITHUB_SHA}
+          EOF
+          if gh release view apk >/dev/null 2>&1; then
+            gh api -X PATCH "repos/$GH_REPO/git/refs/tags/apk" -f sha="$GITHUB_SHA" -F force=true >/dev/null
+            gh release upload apk Parrots.apk --clobber
+            gh release edit apk --title "$TITLE" --notes-file notes.md --latest
+          else
+            gh release create apk Parrots.apk --target "$GITHUB_SHA" --title "$TITLE" --notes-file notes.md --latest
+          fi
