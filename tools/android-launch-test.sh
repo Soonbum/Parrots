@@ -31,7 +31,13 @@ adb shell am force-stop $P
 adb shell pm grant $P android.permission.RECORD_AUDIO
 adb shell am start -W -n $P/.MainActivity
 want 3-restart '마이크 켜기' 24 && tapmic 3-restart
-want 4-listening '듣고 있어요|따라 하는 중' 12
+# 듣는 동안에는 화면이 계속 움직여 글자를 읽기 어렵다. 시스템의 녹음 목록으로 확인한다
+R=''; for _ in $(seq 1 12); do R=$(adb shell dumpsys audio | grep -F "$P" | grep -iE 'rec (start|update)|riid|session' | tail -2 | tr '\n' ' '); [ -n "$R" ] && break; sleep 5; done
+adb exec-out screencap -p > shots/4-listening.png
+if [ -n "$R" ]; then echo "::notice title=4-listening::녹음 중 ${R:0:400}"; else echo "::error title=4-listening::녹음 기록 없음. $(adb shell dumpsys audio | grep -iA12 'RecordActivityMonitor' | head -14 | tr '\n' ' ')"; FAIL=1; fi
+# 다시 눌러 끄면 처음 상태로 돌아와야 한다(화면이 멈추지 않았다는 뜻)
+sleep 3; tapmic 3-restart
+want 5-stopped '마이크 켜기' 24
 adb logcat -d > shots/logcat.txt
 if grep -E "FATAL EXCEPTION|Capacitor/Console.*(Error|Uncaught)" shots/logcat.txt; then echo "::error title=오류 기록::$(grep -E 'FATAL EXCEPTION|Capacitor/Console.*(Error|Uncaught)' shots/logcat.txt | head -3 | tr '\n' ' ')"; FAIL=1; fi
 adb shell pidof $P >/dev/null || { echo "::error::앱이 꺼졌음"; FAIL=1; }
