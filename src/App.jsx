@@ -1,4 +1,6 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import { Capacitor } from '@capacitor/core';
+import { App as Native } from '@capacitor/app';
 import { Stage } from './three/stage.js';
 import { ParrotAudio } from './audio/engine.js';
 import { BY_ID, SPECIES, VARIANTS } from './data/species.js';
@@ -15,7 +17,9 @@ const load = () => {
 };
 const MIC = {
   unsupported: '이 브라우저에서는 마이크를 쓸 수 없어요. 크롬이나 사파리에서 열어 주세요.',
-  denied: '마이크가 막혀 있어요. 주소창 옆 사이트 설정에서 마이크를 허용한 뒤 다시 눌러 주세요.',
+  denied: Capacitor.isNativePlatform()
+    ? '마이크가 막혀 있어요. 휴대폰 설정의 앱 권한에서 마이크를 허용한 뒤 다시 눌러 주세요.'
+    : '마이크가 막혀 있어요. 주소창 옆 사이트 설정에서 마이크를 허용한 뒤 다시 눌러 주세요.',
   missing: '연결된 마이크가 없어요. 마이크를 연결한 뒤 다시 눌러 주세요.',
   failed: '마이크를 켜지 못했어요. 다른 앱이 마이크를 쓰고 있는지 확인해 주세요.',
 };
@@ -44,6 +48,14 @@ export default function App() {
   useEffect(() => { stage.current?.setBirds(full); try { localStorage.setItem('parrots', JSON.stringify(birds.map((b) => [b.sid, b.v]))); } catch { /* 저장 불가 */ } }, [full, birds]);
   useEffect(() => { audio.together = together; }, [audio, together]);
   useEffect(() => { if (!msg) return undefined; const t = setTimeout(() => setMsg(''), 6000); return () => clearTimeout(t); }, [msg]);
+  // 화면을 벗어나면 마이크를 끈다
+  useEffect(() => { const h = () => { if (document.hidden) { audio.hush(); audio.stop(); } }; document.addEventListener('visibilitychange', h); return () => document.removeEventListener('visibilitychange', h); }, [audio]);
+  // 안드로이드 뒤로 가기: 목록이 열려 있으면 닫고, 아니면 앱을 나간다
+  useEffect(() => {
+    if (!Capacitor.isNativePlatform()) return undefined;
+    const l = Native.addListener('backButton', () => (sheet ? setSheet(false) : Native.exitApp()));
+    return () => { l.then((x) => x.remove()); };
+  }, [sheet]);
   useEffect(() => { const k = (e) => e.key === 'Escape' && setSheet(false); addEventListener('keydown', k); return () => removeEventListener('keydown', k); }, []);
 
   const add = useCallback((sid) => {

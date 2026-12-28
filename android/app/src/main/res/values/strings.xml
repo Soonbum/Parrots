@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">따라쟁이 앵무새</string>
+    <string name="title_activity_main">따라쟁이 앵무새</string>
+    <string name="package_name">io.github.soonbum.parrots</string>
+    <string name="custom_url_scheme">io.github.soonbum.parrots</string>
+</resources>

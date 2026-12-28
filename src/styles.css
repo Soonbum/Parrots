@@ -1,4 +1,5 @@
-:root { --ink: #17352a; --soft: #4d6757; --paper: #fbfdf4; --line: #d3dfbd; --leaf: #2f7d3c; --cheek: #f2801f; --sun: #fbd01c; }
+:root { --safe-top: max(env(safe-area-inset-top, 0px), var(--safe-area-inset-top, 0px)); --safe-bottom: max(env(safe-area-inset-bottom, 0px), var(--safe-area-inset-bottom, 0px));
+  --ink: #17352a; --soft: #4d6757; --paper: #fbfdf4; --line: #d3dfbd; --leaf: #2f7d3c; --cheek: #f2801f; --sun: #fbd01c; }
 * { box-sizing: border-box; margin: 0; }
 html, body, #root { height: 100%; }
 body { font: 400 16px/1.5 'IBM Plex Sans KR', sans-serif; color: var(--ink); background: #dcebb8; overflow: hidden; -webkit-tap-highlight-color: transparent; }
@@ -69,17 +70,17 @@ h1, h2 { font-family: 'Do Hyeon', sans-serif; font-weight: 400; line-height: 1.1
 @media (max-width: 1180px) and (min-width: 861px) { .app { grid-template-columns: minmax(0, 1fr) 320px; } .card { bottom: auto; top: 66px; } }
 @media (max-width: 860px) {
   .app { grid-template-columns: 1fr; }
-  .stage h1 { left: 18px; top: calc(12px + env(safe-area-inset-top)); font-size: 21px; }
-  .card { left: 18px; right: 18px; bottom: auto; top: calc(42px + env(safe-area-inset-top)); width: auto; }
+  .stage h1 { left: 18px; top: calc(12px + var(--safe-top)); font-size: 21px; }
+  .card { left: 18px; right: 18px; bottom: auto; top: calc(42px + var(--safe-top)); width: auto; }
   .card h2 { font-size: 25px; }
   .voice { margin-top: 0; }
   .variants { margin-top: 6px; }
   .acts { margin-top: 0; }
-  .bar { bottom: calc(18px + env(safe-area-inset-bottom)); }
+  .bar { bottom: calc(18px + var(--safe-bottom)); }
   .controls { display: grid; grid-template-columns: 1fr auto 1fr; gap: 12px 16px; justify-items: center; }
   .pickbtn { display: block; order: 1; } .mic { order: 2; } .controls .side:last-child { order: 3; } .order { order: 4; grid-column: 1 / -1; width: 180px; height: 40px; }
   .scrim { display: block; position: fixed; inset: 0; background: rgb(23 53 42 / .4); z-index: 2; }
-  .catalog { position: fixed; inset: 14dvh 0 0; z-index: 3; border-radius: 16px 16px 0 0; transform: translateY(102%); visibility: hidden; transition: transform .28s ease-out, visibility 0s .28s; padding-bottom: env(safe-area-inset-bottom); }
+  .catalog { position: fixed; inset: 14dvh 0 0; z-index: 3; border-radius: 16px 16px 0 0; transform: translateY(102%); visibility: hidden; transition: transform .28s ease-out, visibility 0s .28s; padding-bottom: var(--safe-bottom); }
   .catalog.open { transform: none; visibility: visible; transition: transform .28s ease-out; }
   .catalog .close { display: block; }
   .groups { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; } .groups button { flex: none; min-height: 38px; }
